@@ -1,0 +1,1 @@
+﻿seed=1 mode=expert result=victory steps=37 hp=35/78 gold=74 deck=13 relics=ember_quill,glass_eye,bone_charm,tide_ink turns=24 combats=4 killed=5 ms=35.6

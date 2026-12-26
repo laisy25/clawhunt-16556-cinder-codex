@@ -1,0 +1,5 @@
+﻿c385f02854ddc927741c0e6402953e3272cf1a2bcfac37ac231a1877035eee1a  docs/screenshots/01-title.png
+998f170fa5e0760bc0fd56ab9b6ec2e47d196a47e9ac62485c96ecee09f8e4d9  docs/screenshots/02-map.png
+85e8b191c699fe7f9271da7f9d6597fb0f3eb928ae165ca5cb4b35803d1a5c91  docs/screenshots/03-combat.png
+008efc835f7841f03cdce31b10fb94b775dbb6ede2590c83b0cad33b3a509ae6  docs/screenshots/04-victory.png
+f2eb13fe11b6e689bedfb488332e3280c2600b82cedb4f5141fef6a1042bafed  docs/screenshots/05-reward.png

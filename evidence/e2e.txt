@@ -1,0 +1,29 @@
+﻿E2E PASS
+{
+  "clickTest": {
+    "seed": "16556",
+    "playedCard": "Margin Guard",
+    "turnAfterEnd": 2,
+    "targetEnemy": "e1"
+  },
+  "fullRun": {
+    "seed": "1",
+    "mode": "expert",
+    "actions": 109,
+    "screen": "victory",
+    "hp": 35,
+    "deck": 13,
+    "turns": 24,
+    "cardsPlayed": 76,
+    "bossDefeated": true,
+    "byteIdenticalToNode": true
+  },
+  "consoleErrors": 0,
+  "screenshots": [
+    "docs/screenshots/01-title.png",
+    "docs/screenshots/02-map.png",
+    "docs/screenshots/03-combat.png",
+    "docs/screenshots/04-victory.png",
+    "docs/screenshots/05-reward.png"
+  ]
+}

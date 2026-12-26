@@ -1,0 +1,14 @@
+﻿
+> cinder-codex@0.1.0 build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 1443 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     4.41 kB │ gzip:   1.61 kB
+dist/assets/index-QWRgTXaC.css     14.89 kB │ gzip:   4.09 kB
+dist/assets/index-BHH-T2pc.js   2,162.65 kB │ gzip: 558.10 kB
+
+✓ built in 626ms

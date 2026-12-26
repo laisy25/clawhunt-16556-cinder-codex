@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CINDER CODEX</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a10'/%3E%3Cpath d='M32 7l10 21-10 29-10-29z' fill='%23e8b45f'/%3E%3Cpath d='M32 20l4 11-4 15-4-15z' fill='%232b1c0e'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="Cinder Codex PlayCanvas board"></canvas>
+      <div id="ui">
+        <header id="hud" class="hud hidden">
+          <div class="hud-left">
+            <div class="hp-block">
+              <span class="hp-label">HP</span>
+              <div class="bar"><div id="hp-fill" class="fill"></div></div>
+              <span id="hp-value">70 / 70</span>
+            </div>
+            <div class="badge gold-badge"><span>GOLD</span><b id="gold-value">0</b></div>
+            <div id="relics" class="relics"></div>
+            <div id="player-statuses" class="statuses"></div>
+          </div>
+          <div class="hud-center">
+            <div class="act-label">ACT I · THE ASH STACK</div>
+            <div id="room-label" class="room-label">Choose a path</div>
+          </div>
+          <div class="hud-right">
+            <div class="piles">
+              <span>Draw <b id="draw-count">0</b></span>
+              <span>Discard <b id="discard-count">0</b></span>
+              <span>Exhaust <b id="exhaust-count">0</b></span>
+            </div>
+            <button id="deck-button" class="ghost-button small">Deck</button>
+          </div>
+        </header>
+
+        <div id="enemy-plates" class="enemy-plates"></div>
+
+        <div id="combat-controls" class="combat-controls hidden">
+          <div class="energy-orb" id="energy-orb">
+            <span class="energy-label">ENERGY</span>
+            <b id="energy-value">3</b>
+            <span class="energy-max">/ 3</span>
+          </div>
+          <div class="combat-log" id="combat-log"></div>
+          <button id="end-turn" class="primary-button end-turn">End Turn <kbd>E</kbd></button>
+        </div>
+
+        <div id="toast" class="toast hidden"></div>
+
+        <section id="title-screen" class="screen title-screen">
+          <div class="title-copy">
+            <div class="eyebrow">A PLAYCANVAS DECK-BUILDING ROGUELIKE</div>
+            <h1>CINDER <span>CODEX</span></h1>
+            <p class="tagline">Ink is memory. Ember is will.<br />Read the archive. Rewrite your fate.</p>
+            <ul class="feature-list">
+              <li>Branching seven-storey route</li>
+              <li>24 cards · 6 relics · 8 enemies</li>
+              <li>Intent reading, Blight, upgrades</li>
+            </ul>
+          </div>
+          <div class="title-panel">
+            <label class="seed-field">Seed
+              <input id="seed-input" type="text" value="1" maxlength="32" spellcheck="false" autocomplete="off" />
+            </label>
+            <label class="toggle-field">
+              <input id="expert-toggle" type="checkbox" checked />
+              <span>Expert · Ascension I<small>Enemy HP +15%, +1 damage per hit, rest heals 25%</small></span>
+            </label>
+            <button id="start-run" class="primary-button big">Start Run</button>
+            <p class="hint">Click a card to play it · click an enemy to retarget · <kbd>E</kbd> ends the turn</p>
+          </div>
+        </section>
+
+        <section id="overlay" class="screen overlay hidden">
+          <div id="overlay-panel" class="overlay-panel"></div>
+        </section>
+
+        <section id="deck-overlay" class="screen overlay hidden">
+          <div class="overlay-panel deck-panel">
+            <div class="deck-header">
+              <div>
+                <div class="overlay-kicker">REFERENCE</div>
+                <h2 id="deck-title">Your deck</h2>
+              </div>
+              <button id="deck-close" class="ghost-button">Close</button>
+            </div>
+            <div id="deck-grid" class="card-grid"></div>
+          </div>
+        </section>
+
+        <div id="boot-screen">CINDER CODEX — loading…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

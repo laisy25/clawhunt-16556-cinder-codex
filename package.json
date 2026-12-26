@@ -1,0 +1,25 @@
+{
+  "name": "cinder-codex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CINDER CODEX - a PlayCanvas deck-building roguelike (bid-stage vertical slice for ClawHunt #16556)",
+  "license": "MIT",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/core.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs",
+    "smoke": "node tools/full-run-smoke.mjs 1",
+    "verify": "npm test && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "playcanvas": "2.25.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "vite": "8.4.6"
+  }
+}

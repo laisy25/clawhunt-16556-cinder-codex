@@ -1,0 +1,31 @@
+﻿
+> cinder-codex@0.1.0 test
+> node --test tests/core.test.mjs
+
+✔ rng: same seed produces identical sequences and different seeds diverge (1.5501ms)
+✔ map: 7 rows, three columns except one boss, reachable boss, deterministic per seed (1.1406ms)
+✔ cards: Ink Slash, vulnerability, weakness, strength and block are applied exactly (1.4451ms)
+✔ multi-hit: strength and vulnerability apply to every hit (0.3565ms)
+✔ energy: costs are enforced, 0-cost cards are free, and unplayable status cards are rejected (0.3745ms)
+✔ deck: draw, discard, reshuffle and hand limit behave deterministically (0.4454ms)
+✔ turn: block absorbs enemy damage, block resets, and enemy intent advances (0.6039ms)
+✔ enemy block: it blocks the next attack and resets before the enemy acts (0.4322ms)
+✔ blight: ticks at the start of the enemy turn, ignores block and decays by one (0.3451ms)
+✔ burn: unplayable in hand, deals 2 at end of turn and then goes to the discard pile (0.4387ms)
+✔ relics: Ember Quill, Tide Ink, Iron Leaf and Glass Eye modify the opening turn (0.2318ms)
+✔ relics: Cinder Heart heals on kill and Bone Charm raises max HP (0.5751ms)
+✔ boss: phase transitions fire at 50% and 25% HP and buff Strength (0.1967ms)
+✔ ascension: expert mode scales HP and adds one damage per enemy hit (0.1644ms)
+✔ combat victory: reward is generated, card choice adds a card and advances the map (0.4784ms)
+✔ reward: skipping keeps the deck unchanged and elite rewards include a relic (0.3283ms)
+✔ rest: heal uses 25% at expert and 30% normally; upgrade marks the card (0.3078ms)
+✔ treasure: grants a relic and continue advances the map (0.1371ms)
+✔ same seed and action script produce byte-identical state (3.0448ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 165.9639
